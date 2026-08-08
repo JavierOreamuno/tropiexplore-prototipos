@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, nosnippet">
+<title>TropiExplore · La Fortuna — dirección B “Expediente”</title>
+<meta name="description" content="Prototipo de portada. No es una página en producción.">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="home">
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="proto-flag" role="note">Prototipo · dirección B “Expediente” · portada · copy e imágenes reales del sitio</div>
+
+<header class="bar" data-header>
+  <div class="shell bar__inner">
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>TropiExplore</a>
+    <nav class="bar__nav" aria-label="Primary">
+      <a href="#planner">Plan</a>
+      <a href="#catalogue">Catalogue</a>
+      <a href="#why">Why us</a>
+    </nav>
+    <a class="bar__cta" href="tour.html">Book</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ── Masthead: the planning question, not a slogan ─────────────── -->
+  <section class="hm">
+    <div class="shell hm__grid">
+      <div>
+        <p class="tagline">La Fortuna · Arenal · family-run since 2016</p>
+        <h1>How many days<br><em>do you have?</em></h1>
+        <p class="lede">Twenty-one tours, four difficulty levels, one town. Tell us the length of your stay and we will show you what actually fits — including what to skip.</p>
+
+        <form class="planner" id="planner">
+          <div class="planner__row">
+            <div class="f">
+              <label for="days">Days in La Fortuna</label>
+              <select id="days">
+                <option>1 day</option>
+                <option selected>2 days</option>
+                <option>3 days</option>
+                <option>4 or more</option>
+              </select>
+            </div>
+            <div class="f">
+              <label for="effort">Effort level</label>
+              <select id="effort">
+                <option>Any</option>
+                <option>Gentle — flat walking, boats</option>
+                <option selected>Moderate — a real day out</option>
+                <option>Demanding — rafting, combos</option>
+              </select>
+            </div>
+            <div class="f">
+              <label for="who">Travelling with</label>
+              <select id="who">
+                <option selected>Just adults</option>
+                <option>Children under 8</option>
+                <option>Children 8–12</option>
+                <option>Mixed ages</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn" type="button">Show matching tours</button>
+        </form>
+        <p class="hm__note">Prototype — the planner is illustrative. The real filter runs on the tour data model quoted in the proposal.</p>
+      </div>
+
+      <dl class="spec spec--home">
+        <div><dt>Tours</dt><dd>21 across 4 difficulty levels</dd></div>
+        <div><dt>Base</dt><dd>La Fortuna, Arenal — all departures</dd></div>
+        <div><dt>Pick-up</dt><dd>Free within 7 km of downtown</dd></div>
+        <div><dt>Languages</dt><dd>English · Spanish</dd></div>
+        <div><dt>Booking</dt><dd>Instant confirmation, card payment</dd></div>
+        <div><dt>Cancellation</dt><dd>Free up to 48 h before</dd></div>
+        <div><dt>Rating</dt><dd>5.0 from traveller reviews</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="strip strip--home">
+    <img src="../assets/volcano.jpg" width="1600" height="1200" alt="Arenal volcano from the hiking trail" fetchpriority="high" decoding="async">
+    <img src="../assets/canyoning-hero.jpg" width="1600" height="1067" alt="Guide rappelling down a waterfall near La Fortuna" loading="lazy" decoding="async">
+    <img src="../assets/cano-negro.webp" width="1200" height="1200" alt="Boat tour through the Caño Negro wetland" loading="lazy" decoding="async">
+  </div>
+
+  <!-- ── The catalogue as a table: the strategic move ──────────────── -->
+  <section class="hm-cat" id="catalogue" aria-labelledby="cat-h">
+    <div class="shell">
+      <p class="kicker">The catalogue</p>
+      <h2 id="cat-h">Every tour, side by side.</h2>
+      <p class="sec__lead">No operator in La Fortuna publishes their catalogue as a comparable table. This is the whole bet of this direction.</p>
+
+      <div class="table-wrap">
+        <table class="matrix">
+          <caption class="sr-only">Comparison of the most booked tours</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tour</th><th scope="col">Effort</th><th scope="col">Time</th>
+              <th scope="col">Min age</th><th scope="col">Best for</th><th scope="col">From</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><a href="tour.html">Canyoning La Fortuna</a></th>
+              <td><span class="bars bars--sm" role="img" aria-label="3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td>
+              <td>4 h</td><td>5</td><td>A real adventure day</td><td><strong>$103</strong></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="tour.html">Arenal Volcano Hike</a></th>
+              <td><span class="bars bars--sm" role="img" aria-label="2 of 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></td>
+              <td>3.5 h</td><td>8</td><td>First day, orientation</td><td><strong>$75</strong></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="tour.html">Safari Float · Peñas Blancas</a></th>
+              <td><span class="bars bars--sm" role="img" aria-label="1 of 5"><i class="on"></i><i></i><i></i><i></i><i></i></span></td>
+              <td>3 h</td><td>All ages</td><td>Families, wildlife</td><td><strong>$84</strong></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="tour.html">Sloth Watching Trail</a></th>
+              <td><span class="bars bars--sm" role="img" aria-label="1 of 5"><i class="on"></i><i></i><i></i><i></i><i></i></span></td>
+              <td>2 h</td><td>All ages</td><td>Half a morning</td><td><strong>$60</strong></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="tour.html">Caño Negro Wildlife</a></th>
+              <td><span class="bars bars--sm" role="img" aria-label="1 of 5"><i class="on"></i><i></i><i></i><i></i><i></i></span></td>
+              <td>6 h</td><td>All ages</td><td>Birdwatchers</td><td><strong>$85</strong></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="tour.html">Sarapiquí Rafting</a></th>
+              <td><span class="bars bars--sm" role="img" aria-label="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td>
+              <td>5 h</td><td>12</td><td>Confident swimmers</td><td><strong>$98</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <a class="arrow" href="tour.html">See all 21 tours <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <!-- ── Why us, as evidence not adjectives ───────────────────────── -->
+  <section class="hm-why" id="why" aria-labelledby="why-h">
+    <div class="shell">
+      <p class="kicker">Why book direct</p>
+      <h2 id="why-h">We are locals from La Fortuna who know every trail, river and hidden corner.</h2>
+      <div class="hm-why__grid">
+        <div class="hm-why__points">
+          <ul class="dots">
+            <li>Local guides who live and work in La Fortuna</li>
+            <li>Flexible schedules for each traveller</li>
+            <li>Support throughout your trip via WhatsApp</li>
+            <li>Commitment to quality and safety</li>
+          </ul>
+          <dl class="hm-why__facts">
+            <div><dt>Founder</dt><dd>Jonathan Castro, certified guide, nearly a decade in the Arenal region</dd></div>
+            <div><dt>Structure</dt><dd>Family-run. Tours we operate and partner tours, each labelled on its page</dd></div>
+          </dl>
+        </div>
+        <div class="hm-why__proof">
+          <p class="hm-why__score">5.0 <span role="img" aria-label="Rated 5 out of 5">★★★★★</span></p>
+          <blockquote><p>“Best. Vacation. Ever!! They really know the local environment and where to go.”</p><cite>Vanesa O’Quinn · Spain</cite></blockquote>
+          <blockquote><p>“I was anxious about traveling to the country because it’s such a complex trip, but everything went smoothly with their help.”</p><cite>Kelly Watson · United Kingdom</cite></blockquote>
+          <p class="fine">Real testimonials from the current site. In production these also appear on every tour page, with review structured data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hm-cta">
+    <div class="shell">
+      <h2>Send us your dates. We will send back a plan.</h2>
+      <div class="hm-cta__actions">
+        <a class="btn" href="tour.html">Plan my days</a>
+        <a class="btn btn--line" href="#catalogue">Compare the catalogue</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="shell foot__inner">
+    <p class="foot__brand"><span class="brand__mark" aria-hidden="true"></span> TropiExplore · La Fortuna</p>
+    <nav class="foot__nav" aria-label="Footer">
+      <a href="tour.html">Cancellation policy</a>
+      <a href="tour.html">Terms of service</a>
+      <a href="tour.html">Privacy policy</a>
+    </nav>
+    <p class="foot__note">Prototipo · dirección B “Expediente”</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

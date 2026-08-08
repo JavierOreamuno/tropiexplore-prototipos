@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Tres direcciones de diseño para TropiExplore, derivadas de la auditoría del 2026-08-08.">
+<title>Direcciones de diseño · TropiExplore</title>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+  *,*::before,*::after{box-sizing:border-box}*{margin:0}
+  img{display:block;max-width:100%;height:auto}
+  :root{
+    --ink:#0e1c17;--ink-2:#455a51;--ink-3:#72857c;
+    --paper:#faf9f6;--surface:#fff;--line:#e2e6e1;
+    --canopy:#08251b;--lime:#8cc63f;--lime-ink:#456f0f;--amber:#c9781d;
+    --font:"Instrument Sans",ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --display:"Fraunces",Georgia,serif;
+    --ease:cubic-bezier(.32,.72,0,1);
+  }
+  body{background:var(--paper);color:var(--ink);font-family:var(--font);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  :where(a,button):focus-visible{outline:2.5px solid var(--amber);outline-offset:3px;border-radius:6px}
+  .shell{width:min(100% - 2.5rem,1180px);margin-inline:auto}
+
+  header{padding-block:clamp(3rem,8vw,5.5rem) clamp(2rem,5vw,3rem)}
+  .eyebrow{font-size:.78rem;letter-spacing:.17em;text-transform:uppercase;font-weight:650;color:var(--lime-ink)}
+  h1{font-family:var(--display);font-weight:400;font-size:clamp(2.25rem,1.6rem+3vw,4rem);line-height:1.03;letter-spacing:-.025em;margin-block:1rem 1.25rem}
+  .lede{font-size:clamp(1.05rem,1rem+.4vw,1.3rem);color:var(--ink-2);max-width:64ch}
+  .meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.75rem}
+  .tag{font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:.4rem .85rem;color:var(--ink-2);background:var(--surface)}
+
+  .grid{display:grid;gap:1.25rem;padding-bottom:clamp(3rem,7vw,5rem)}
+  /* minmax(0,1fr) — con 1fr a secas el contenido ensancha la columna y los
+     thumbnails quedan de distinta altura. Mismo bug que en la dirección B. */
+  @media(width>=56rem){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:clip;display:flex;flex-direction:column;
+        transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+  .card:hover{transform:translateY(-4px);box-shadow:0 2px 6px rgb(14 28 23/.06),0 24px 50px -26px rgb(14 28 23/.4)}
+  /* La aspect-ratio va en la imagen, no en el contenedor: dentro de un flex de
+     altura indefinida el contenedor cede ante la relación intrínseca del archivo
+     y los tres thumbnails terminan con alturas distintas. */
+  .card__thumb{position:relative;overflow:clip;background:var(--line);flex:none}
+  .card__thumb img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+  .card__letter{position:absolute;top:.875rem;left:.875rem;width:34px;height:34px;border-radius:50%;
+    display:grid;place-items:center;font-weight:700;font-size:.875rem;background:var(--paper);color:var(--ink)}
+  .card__body{padding:1.5rem;display:flex;flex-direction:column;gap:.75rem;flex:1}
+  .card h2{font-family:var(--display);font-size:1.4rem;font-weight:400;letter-spacing:-.015em}
+  .pick{display:inline-block;vertical-align:middle;margin-left:.5rem;padding:.2rem .55rem;border-radius:99px;background:var(--lime-ink);color:#fff;font-family:var(--font);font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+  .card__bet{font-size:.94rem;color:var(--ink-2)}
+  .card dl{display:grid;gap:.5rem;font-size:.82rem;margin-top:.25rem}
+  .card dt{font-weight:650;color:var(--ink)}
+  .card dd{color:var(--ink-3);margin:0}
+  .gos{margin-top:auto;padding-top:1rem;display:flex;flex-wrap:wrap;gap:1.25rem}
+  .card .go{display:inline-flex;align-items:center;gap:.5rem;min-height:24px;
+    font-weight:650;font-size:.94rem;color:var(--lime-ink)}
+  .card .go--2{color:var(--ink-2)}
+  .card .go span{transition:transform .25s var(--ease)}
+  .card:hover .go span{transform:translateX(4px)}
+
+  .note{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(1.5rem,3vw,2.25rem);margin-bottom:clamp(3rem,7vw,5rem)}
+  .note h3{font-family:var(--display);font-weight:400;font-size:1.5rem;margin-bottom:.75rem}
+  .note p{color:var(--ink-2);max-width:76ch;font-size:.94rem}
+  .note p + p{margin-top:.75rem}
+  .note ul{margin:.75rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.94rem;display:grid;gap:.35rem}
+
+  .table-wrap{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:1.25rem;min-width:38rem}
+  th,td{text-align:left;padding:.7rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+  td:first-child{font-weight:620}
+  .ok{color:var(--lime-ink);font-weight:650}
+
+  footer{border-top:1px solid var(--line);padding-block:2rem;font-size:.8rem;color:var(--ink-3)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="shell">
+    <p class="eyebrow">TropiExplore · Fase de prototipos</p>
+    <h1>Tres direcciones de diseño</h1>
+    <p class="lede">
+      Cada dirección apuesta por un bloqueo distinto del visitante y por una jerarquía distinta.
+      No son tres estéticas del mismo sitio: son tres decisiones de negocio hechas visibles.
+      Cada una incluye <strong>portada y ficha de tour</strong>, para que se vea la dirección
+      visual y la estrategia de UX completa. Las tres usan copy e imágenes reales del sitio
+      actual —incluidos los testimonios y el texto de Jonathan— y las tres sacan a la superficie
+      el contenido que hoy vive dentro de pestañas cerradas.
+    </p>
+    <div class="meta">
+      <span class="tag">Corte 2026-08-08</span>
+      <span class="tag">Copy real del sitio</span>
+      <span class="tag">Imágenes propias del cliente</span>
+      <span class="tag">Mismo stack: WordPress + Elementor</span>
+      <span class="tag">Prototipos · no producción</span>
+    </div>
+  </div>
+</header>
+
+<main class="shell">
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="card__thumb">
+        <img src="assets/canyoning-hero.jpg" width="1600" height="1067" alt="Vista previa de la dirección A" loading="lazy" decoding="async">
+        <span class="card__letter">A</span>
+      </div>
+      <div class="card__body">
+        <h2>Terreno</h2>
+        <p class="card__bet"><strong>La apuesta:</strong> el visitante no reserva porque no sabe si <em>puede</em> hacerlo. La dificultad y la aptitud física mandan la página.</p>
+        <dl>
+          <dt>Portada</dt><dd>Entrada al catálogo por <em>esfuerzo</em>, no por categoría</dd>
+          <dt>Ficha</dt><dd>Foto grande → “¿puedo hacer esto?” → datos → reserva</dd>
+          <dt>Tipografía</dt><dd>Anton condensada + Instrument Sans</dd>
+          <dt>Para quién</dt><dd>Turista que compara actividades y teme pasarse de exigencia</dd>
+        </dl>
+        <div class="gos"><a class="go" href="a-terreno/index.html">Portada <span aria-hidden="true">→</span></a><a class="go go--2" href="a-terreno/tour.html">Ficha de tour <span aria-hidden="true">→</span></a></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card__thumb">
+        <img src="assets/volcano.jpg" width="1600" height="1200" alt="Vista previa de la dirección B" loading="lazy" decoding="async">
+        <span class="card__letter">B</span>
+      </div>
+      <div class="card__body">
+        <h2>Expediente</h2>
+        <p class="card__bet"><strong>La apuesta:</strong> con 21 tours el bloqueo es elegir. La ficha técnica y una tabla comparativa van por encima de la fotografía.</p>
+        <dl>
+          <dt>Portada</dt><dd>“¿Cuántos días tenés?” + catálogo como tabla comparable</dd>
+          <dt>Ficha</dt><dd>Ficha técnica → tabla comparativa → requisitos → reserva</dd>
+          <dt>Tipografía</dt><dd>Instrument Sans, tracking cerrado. Suiza y tabular</dd>
+          <dt>Para quién</dt><dd>Viajero con pocos días que necesita decidir rápido y bien</dd>
+        </dl>
+        <div class="gos"><a class="go" href="b-expediente/index.html">Portada <span aria-hidden="true">→</span></a><a class="go go--2" href="b-expediente/tour.html">Ficha de tour <span aria-hidden="true">→</span></a></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card__thumb">
+        <img src="assets/safari-float.webp" width="1200" height="1200" alt="Vista previa de la dirección C" loading="lazy" decoding="async">
+        <span class="card__letter">C</span>
+      </div>
+      <div class="card__body">
+        <h2>Confirmación <span class="pick">elegida</span></h2>
+        <p class="card__bet"><strong>La apuesta:</strong> el visitante ya quiere ir; no sabe que puede reservar y pagar ahora. El panel de reserva ocupa el hero.</p>
+        <dl>
+          <dt>Portada</dt><dd>Vende <em>disponibilidad</em>: “reservado hoy, en el río mañana”</dd>
+          <dt>Ficha</dt><dd>Reserva y precio → confianza → aptitud → detalle</dd>
+          <dt>Tipografía</dt><dd>Fraunces serif + Instrument Sans. Cálida, hospitalaria</dd>
+          <dt>Para quién</dt><dd>Turista ya decidido que abandona por fricción</dd>
+        </dl>
+        <div class="gos"><a class="go" href="c-confirmacion/index.html">Portada <span aria-hidden="true">→</span></a><a class="go go--2" href="c-confirmacion/tours.html">Catálogo <span aria-hidden="true">→</span></a><a class="go go--2" href="c-confirmacion/tour.html">Ficha de tour <span aria-hidden="true">→</span></a></div>
+      </div>
+    </article>
+
+  </div>
+
+  <section class="note">
+    <h3>Qué comparten las tres</h3>
+    <p>
+      Las diferencias son de jerarquía y de voz, no de rigor. Las tres cumplen los mismos
+      criterios de aceptación que están en la cotización, y las tres resuelven los mismos
+      hallazgos de la auditoría:
+    </p>
+    <ul>
+      <li><strong>Sin pestañas cerradas.</strong> Duración, horarios, punto de encuentro, edad mínima y cancelación se leen sin hacer clic. Hoy tres de cuatro pestañas arrancan cerradas.</li>
+      <li><strong>Total resuelto antes del checkout.</strong> Cambia según tipo de tour, adultos y menores. El privado se cobra por grupo, no por persona.</li>
+      <li><strong>Se dice qué pasa al reservar.</strong> Pago con tarjeta, confirmación escrita inmediata, hora exacta en 24 horas.</li>
+      <li><strong>Una sola acción primaria.</strong> WhatsApp queda como vía secundaria explícita. Hoy hay 7-8 CTAs con 3-4 etiquetas, una vacía.</li>
+      <li><strong>Dificultad como dato comparable.</strong> Escala de 5 pasos. Ningún competidor de La Fortuna la publica de forma consistente.</li>
+      <li><strong>Una sola barra flotante en móvil</strong>, que se oculta cuando el panel de reserva real está en pantalla. Hoy el chat y el badge de reCAPTCHA tapan el texto al mismo tiempo.</li>
+    </ul>
+    <p>
+      El sistema de reserva no se toca: JetBooking + WooCommerce + Tilopay sigue siendo el motor.
+      Estos prototipos rediseñan la página que lo rodea.
+    </p>
+  </section>
+
+  <section class="note">
+    <h3>Verificación contra los presupuestos</h3>
+    <p>Medido en las tres direcciones a 1440, 768 y 390 px, con las mismas herramientas de la auditoría:</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Criterio</th><th>Sitio actual</th><th>A</th><th>B</th><th>C</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Desborde horizontal</td><td>141 px en 9/9 páginas</td><td class="ok">0</td><td class="ok">0</td><td class="ok">0</td></tr>
+          <tr><td>Objetivos táctiles &lt; 24 px</td><td>9–14 por página</td><td class="ok">0</td><td class="ok">0</td><td class="ok">0</td></tr>
+          <tr><td>Imágenes sin texto alternativo</td><td>0 en tours</td><td class="ok">0</td><td class="ok">0</td><td class="ok">0</td></tr>
+          <tr><td>Imágenes sin dimensiones</td><td>hasta 7 por página</td><td class="ok">0</td><td class="ok">0</td><td class="ok">0</td></tr>
+          <tr><td>Nodos DOM · portada</td><td>687</td><td class="ok">192</td><td class="ok">234</td><td class="ok">135</td></tr>
+          <tr><td>Nodos DOM · ficha de tour</td><td>673–997</td><td class="ok">244</td><td class="ok">282</td><td class="ok">223</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      <strong>Una decisión declarada:</strong> el sitio actual no carga ninguna fuente web, y eso lo
+      registramos como una fortaleza. Estos prototipos sí cargan tipografías, pero
+      <em>auto-hospedadas</em> y en formato woff2, no desde un CDN de terceros. Es un intercambio
+      deliberado: peso a cambio de voz tipográfica propia. Si prefieren conservar cero fuentes web,
+      las tres direcciones funcionan con la pila del sistema y lo indicamos en el traspaso.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="shell">
+    <p>Prototipos para evaluación · TropiExplore · 8 de agosto de 2026 · no son páginas de reserva reales.</p>
+  </div>
+</footer>
+
+</body>
+</html>

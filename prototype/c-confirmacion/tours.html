@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, nosnippet">
+<title>All tours · La Fortuna &amp; Arenal — TropiExplore</title>
+<meta name="description" content="Prototipo del catálogo de tours. No es una página en producción.">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="catalogue">
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="proto-flag" role="note">Prototipo · dirección C “Confirmación” · catálogo · precios y textos reales del sitio</div>
+
+<header class="nav" data-header>
+  <div class="shell nav__inner">
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>TropiExplore</a>
+    <p class="nav__promise"><span aria-hidden="true">✓</span> Instant confirmation · free cancellation 48 h</p>
+    <a class="nav__cta" href="tour.html">Check dates</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ── Hub header: the /tours/ page currently has no h1 and 255 words ── -->
+  <section class="cat-head">
+    <div class="shell">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">All tours</li>
+        </ol>
+      </nav>
+      <p class="kicker">21 tours · La Fortuna &amp; Arenal</p>
+      <h1>Everything we run, in one place.</h1>
+      <p class="cat-head__lead">
+        Sorted so you can actually choose: how demanding it is, how long it takes, what it costs,
+        and whether it is a single activity or a full combo day. Every tour confirms instantly and
+        can be cancelled free up to 48&nbsp;hours before departure.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── Filters ─────────────────────────────────────────────────── -->
+  <section class="filters" aria-label="Filter tours">
+    <div class="shell">
+      <form class="filters__bar" data-filters>
+        <div class="filters__group">
+          <span class="filters__label" id="lbl-effort">Effort</span>
+          <div class="chips" role="group" aria-labelledby="lbl-effort">
+            <button type="button" class="chip is-on" data-filter="effort" data-value="all">All</button>
+            <button type="button" class="chip" data-filter="effort" data-value="1">Gentle</button>
+            <button type="button" class="chip" data-filter="effort" data-value="2">Easy</button>
+            <button type="button" class="chip" data-filter="effort" data-value="3">Moderate</button>
+            <button type="button" class="chip" data-filter="effort" data-value="4">Demanding</button>
+          </div>
+        </div>
+
+        <div class="filters__group">
+          <span class="filters__label" id="lbl-len">Half or full day</span>
+          <div class="chips" role="group" aria-labelledby="lbl-len">
+            <button type="button" class="chip is-on" data-filter="len" data-value="all">All</button>
+            <button type="button" class="chip" data-filter="len" data-value="short">Up to 4 h</button>
+            <button type="button" class="chip" data-filter="len" data-value="long">Full day</button>
+          </div>
+        </div>
+
+        <div class="filters__group">
+          <span class="filters__label" id="lbl-type">Type</span>
+          <div class="chips" role="group" aria-labelledby="lbl-type">
+            <button type="button" class="chip is-on" data-filter="type" data-value="all">All</button>
+            <button type="button" class="chip" data-filter="type" data-value="single">Single activity</button>
+            <button type="button" class="chip" data-filter="type" data-value="combo">Combo day</button>
+            <button type="button" class="chip" data-filter="type" data-value="transfer">Transfers</button>
+          </div>
+        </div>
+
+        <p class="filters__count" role="status" aria-live="polite" data-count>Showing all 21 tours</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── The catalogue ───────────────────────────────────────────── -->
+  <section class="cat" aria-labelledby="cat-h">
+    <h2 id="cat-h" class="sr-only">Tour catalogue</h2>
+    <div class="shell">
+      <ul class="cat__grid" data-grid>
+
+        <!-- GENTLE -->
+        <li class="tcard" data-effort="1" data-len="short" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/sloth.webp" width="1200" height="1200" alt="Three-toed sloth resting in a tree" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 1 of 5"><i class="on"></i><i></i><i></i><i></i><i></i></span><span class="tcard__len">≈ 2 h</span></span>
+              <span class="tcard__name">Sloth Watching Trail</span>
+              <span class="tcard__note">From age 3 · minimum 2 adults</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$60</strong></span><span class="slot slot--sm">Today 14:00</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="1" data-len="short" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/safari-float.webp" width="1200" height="1200" alt="Safari float boat on the Peñas Blancas river" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 1 of 5"><i class="on"></i><i></i><i></i><i></i><i></i></span><span class="tcard__len">≈ 3 h</span></span>
+              <span class="tcard__name">Safari Float · Peñas Blancas</span>
+              <span class="tcard__note">From age 3 · families</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$74</strong></span><span class="slot slot--sm">Tomorrow 8:00</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="1" data-len="short" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/tree-frog-night.jpg" width="1600" height="1600" alt="Masked tree frog photographed on a night walk" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 1 of 5"><i class="on"></i><i></i><i></i><i></i><i></i></span><span class="tcard__len">≈ 1.5 h</span></span>
+              <span class="tcard__name">Night Wildlife Safari</span>
+              <span class="tcard__note">Guided walk after dark</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$55</strong></span><span class="slot slot--sm">Today 17:45</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="1" data-len="short" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/cano-negro.webp" width="1200" height="1200" alt="Boat tour through the Caño Negro wetland" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 1 of 5"><i class="on"></i><i></i><i></i><i></i><i></i></span><span class="tcard__len">≈ 3 h</span></span>
+              <span class="tcard__name">Bird Watching near Arenal</span>
+              <span class="tcard__note">Early morning · for bird lovers</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$84</strong></span><span class="slot slot--sm">Tomorrow 5:30</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="1" data-len="long" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/cano-negro.webp" width="1200" height="1200" alt="Wildlife boat tour on the Caño Negro wetland" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 1 of 5"><i class="on"></i><i></i><i></i><i></i><i></i></span><span class="tcard__len">≈ 7 h</span></span>
+              <span class="tcard__name">Caño Negro Wildlife Experience</span>
+              <span class="tcard__note">Ramsar wetland · boat tour</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$85</strong></span><span class="slot slot--sm">Tomorrow 7:00</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="1" data-len="short" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/volcano.jpg" width="1600" height="1200" alt="Coffee and chocolate tasting near La Fortuna" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 1 of 5"><i class="on"></i><i></i><i></i><i></i><i></i></span><span class="tcard__len">≈ 3 h</span></span>
+              <span class="tcard__name">Coffee &amp; Chocolate Tour</span>
+              <span class="tcard__note">Tasting · all ages</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$46</strong></span><span class="slot slot--sm">Today 13:00</span></span>
+            </span>
+          </a>
+        </li>
+
+        <!-- EASY -->
+        <li class="tcard" data-effort="2" data-len="short" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/volcano.jpg" width="1600" height="1200" alt="Arenal volcano seen from the hiking trail" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 2 of 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="tcard__len">≈ 3.5 h</span></span>
+              <span class="tcard__name">Arenal Volcano Hike</span>
+              <span class="tcard__note">Rainforest trail · lava fields</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$75</strong></span><span class="slot slot--sm">Tomorrow 7:30</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="2" data-len="short" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/volcano.jpg" width="1600" height="1200" alt="Hanging bridge over the rainforest canopy" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 2 of 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="tcard__len">≈ 2.5 h</span></span>
+              <span class="tcard__name">Hanging Bridges</span>
+              <span class="tcard__note">Scenic canopy walk</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$79</strong></span><span class="slot slot--sm">Tomorrow 8:00</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="2" data-len="short" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/canyoning-hero.jpg" width="1600" height="1067" alt="Zipline platform above the rainforest" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 2 of 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="tcard__len">≈ 3 h</span></span>
+              <span class="tcard__name">Zipline &amp; Waterfall Canopy</span>
+              <span class="tcard__note">Cables over the canyon</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$83</strong></span><span class="slot slot--sm">Today 13:30</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="2" data-len="short" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/night-tour.jpg" width="1600" height="1728" alt="Horseback riding towards La Fortuna waterfall" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 2 of 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="tcard__len">≈ 3 h</span></span>
+              <span class="tcard__name">Horse Riding &amp; Waterfall</span>
+              <span class="tcard__note">La Fortuna waterfall</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$79</strong></span><span class="slot slot--sm">Tomorrow 8:30</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="2" data-len="short" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/volcano.jpg" width="1600" height="1200" alt="Side by side vehicle on a rainforest track" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 2 of 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="tcard__len">≈ 2 h</span></span>
+              <span class="tcard__name">Side by Side Family Tour</span>
+              <span class="tcard__note">All ages welcome · per vehicle</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$300</strong></span><span class="slot slot--sm">Tomorrow 10:00</span></span>
+            </span>
+          </a>
+        </li>
+
+        <!-- MODERATE -->
+        <li class="tcard" data-effort="3" data-len="short" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/canyoning-hero.jpg" width="1600" height="1067" alt="Guide rappelling down a waterfall near La Fortuna" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="tcard__len">≈ 4 h</span></span>
+              <span class="tcard__name">Canyoning La Fortuna</span>
+              <span class="tcard__note">From age 5 · four waterfalls</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$103</strong></span><span class="slot slot--sm">Tomorrow 8:00</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="3" data-len="short" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/volcano.jpg" width="1600" height="1200" alt="ATV on a rainforest track near Arenal" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="tcard__len">≈ 3 h</span></span>
+              <span class="tcard__name">ATV Rainforest Adventure</span>
+              <span class="tcard__note">Off-road · licence required</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$101</strong></span><span class="slot slot--sm">Tomorrow 10:00</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="3" data-len="long" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/canyoning-hero.jpg" width="1600" height="1067" alt="Waterfall rappelling on the Arenal canyoning route" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="tcard__len">≈ 5 h</span></span>
+              <span class="tcard__name">Arenal Waterfall Rappelling</span>
+              <span class="tcard__note">Guided canyoning route</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$125</strong></span><span class="slot slot--sm">Tomorrow 7:30</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="3" data-len="long" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/safari-float.webp" width="1200" height="1200" alt="Río Celeste turquoise waterfall" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="tcard__len">6–7 h</span></span>
+              <span class="tcard__name">Río Celeste &amp; Maleku</span>
+              <span class="tcard__note">Child rate $110 · min. 2 adults</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$149</strong></span><span class="slot slot--sm">Tomorrow 6:30</span></span>
+            </span>
+          </a>
+        </li>
+
+        <!-- COMBOS -->
+        <li class="tcard" data-effort="3" data-len="long" data-type="combo">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/canyoning-hero.jpg" width="1600" height="1067" alt="Canyoning descent on the combined day tour" loading="lazy" decoding="async"><span class="tcard__flag">Combo day</span></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="tcard__len">6–7 h</span></span>
+              <span class="tcard__name">Canyoning + Hanging Bridges</span>
+              <span class="tcard__note">Two activities, one day</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$182</strong></span><span class="slot slot--sm">Tomorrow 7:00</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="3" data-len="long" data-type="combo">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/canyoning-hero.jpg" width="1600" height="1067" alt="Canyoning and zipline combination day" loading="lazy" decoding="async"><span class="tcard__flag">Combo day</span></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="tcard__len">6–7 h</span></span>
+              <span class="tcard__name">Canyoning + Zipline</span>
+              <span class="tcard__note">Rappelling and canopy cables</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$186</strong></span><span class="slot slot--sm">Tomorrow 7:00</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="4" data-len="long" data-type="combo">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/canyoning-hero.jpg" width="1600" height="1067" alt="Rafting and canyoning combination day" loading="lazy" decoding="async"><span class="tcard__flag">Combo day</span></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="tcard__len">6–7 h</span></span>
+              <span class="tcard__name">Canyoning + Rafting</span>
+              <span class="tcard__note">The most demanding day we run</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$183</strong></span><span class="slot slot--sm">Tomorrow 6:45</span></span>
+            </span>
+          </a>
+        </li>
+
+        <li class="tcard" data-effort="3" data-len="long" data-type="combo">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/volcano.jpg" width="1600" height="1200" alt="Hanging bridges with the Arenal volcano behind" loading="lazy" decoding="async"><span class="tcard__flag">Combo day</span></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="tcard__len">6–7 h</span></span>
+              <span class="tcard__name">Hanging Bridges + Volcano + Waterfall</span>
+              <span class="tcard__note">Three sites in one day</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$195</strong></span><span class="slot slot--sm">Tomorrow 7:15</span></span>
+            </span>
+          </a>
+        </li>
+
+        <!-- DEMANDING -->
+        <li class="tcard" data-effort="4" data-len="long" data-type="single">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/safari-float.webp" width="1200" height="1200" alt="Whitewater rafting on the Sarapiquí river" loading="lazy" decoding="async"></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="tcard__len">≈ 7 h</span></span>
+              <span class="tcard__name">Sarapiquí Rafting · Class III–IV</span>
+              <span class="tcard__note">From age 12 · confident swimmers</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$98</strong></span><span class="slot slot--sm">Tomorrow 6:30</span></span>
+            </span>
+          </a>
+        </li>
+
+        <!-- TRANSFERS -->
+        <li class="tcard" data-effort="1" data-len="long" data-type="transfer">
+          <a href="tour.html">
+            <span class="tcard__media"><img src="../assets/night-tour.jpg" width="1600" height="1728" alt="Private van transfer across Costa Rica" loading="lazy" decoding="async"><span class="tcard__flag tcard__flag--alt">Transfer</span></span>
+            <span class="tcard__body">
+              <span class="tcard__top"><span class="eff" role="img" aria-label="Effort 1 of 5"><i class="on"></i><i></i><i></i><i></i><i></i></span><span class="tcard__len">Varies</span></span>
+              <span class="tcard__name">Private Shuttle Service</span>
+              <span class="tcard__note">San José · Liberia · Monteverde · Pacific</span>
+              <span class="tcard__foot"><span class="tcard__price">From <strong>$205</strong></span><span class="slot slot--sm">Daily</span></span>
+            </span>
+          </a>
+        </li>
+
+      </ul>
+
+      <p class="cat__empty" data-empty hidden>No tours match those filters. <button type="button" class="linkish" data-reset>Clear filters</button></p>
+
+      <p class="cat__note">
+        <strong>Nota del prototipo.</strong> Los precios y los textos son reales del sitio actual —verificados uno por uno
+        contra la pestaña <em>Prices</em> de cada ficha—. Las <strong>escalas de esfuerzo y las horas de salida son
+        propuestas</strong>, no datos del cliente: la escala se define junto a los guías, y la disponibilidad la
+        entrega el sistema de reserva que ya está en producción.
+      </p>
+    </div>
+  </section>
+
+  <section class="hcta">
+    <div class="shell hcta__inner">
+      <h2>Not sure which one fits? Tell us your dates.</h2>
+      <div class="hcta__actions">
+        <a class="btn" href="tour.html">Check availability</a>
+        <a class="btn btn--line" href="index.html">Back to home</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="shell foot__grid">
+    <div>
+      <p class="foot__brand"><span class="brand__mark" aria-hidden="true"></span> TropiExplore</p>
+      <p class="foot__blurb">Family-run in La Fortuna. Tours we run ourselves and partner tours we have worked with for years — each one labelled on its page.</p>
+    </div>
+    <nav aria-label="Footer">
+      <h2>Practical</h2>
+      <a href="tour.html">Cancellation policy</a>
+      <a href="tour.html">Terms of service</a>
+      <a href="tour.html">Privacy policy</a>
+    </nav>
+  </div>
+  <div class="shell foot__legal"><p>Prototipo para evaluación · no es una página de reserva real.</p><p>Dirección C · “Confirmación”</p></div>
+</footer>
+
+<script src="catalogue.js"></script>
+</body>
+</html>

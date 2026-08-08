@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, nosnippet">
+<title>Canyoning La Fortuna — Waterfall Rappelling · TropiExplore prototype</title>
+<meta name="description" content="Prototype of the TropiExplore tour detail template. Not a production page.">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="proto-flag" role="note">Prototipo · dirección A “Terreno” · copy e imágenes reales del sitio · no es una página en producción</div>
+
+<header class="masthead" data-header>
+  <div class="shell masthead__inner">
+    <a class="brand" href="#main">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__name">TropiExplore</span>
+    </a>
+    <nav class="masthead__nav" aria-label="Primary">
+      <a href="#tours">All tours</a>
+      <a href="#practical">Practical info</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+    <a class="masthead__cta" href="#book">Check availability</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ── Hero ─────────────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero__media">
+      <img src="../assets/canyoning-hero.jpg" width="1600" height="1067" alt="Guide rappelling down a waterfall in the rainforest near La Fortuna" fetchpriority="high" decoding="async">
+    </div>
+    <div class="shell hero__inner">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="#tours">Tours</a></li>
+          <li><a href="#tours">Adventure</a></li>
+          <li aria-current="page">Canyoning La Fortuna</li>
+        </ol>
+      </nav>
+      <h1 class="hero__title">Canyoning<br>La&nbsp;Fortuna</h1>
+      <p class="hero__lead">Four waterfalls, one canyon, and a guide who has done this a thousand times. The classic Pure&nbsp;Trek descent, 20&nbsp;minutes from town.</p>
+      <ul class="hero__facts">
+        <li><span>Duration</span><strong>≈ 4 hours</strong></li>
+        <li><span>Difficulty</span><strong>Moderate · 3 of 5</strong></li>
+        <li><span>From age</span><strong>5 years</strong></li>
+        <li><span>Group</span><strong>Min. 2 people</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="shell layout">
+
+    <!-- ── Left column: the decision content ───────────────────────── -->
+    <div class="layout__main">
+
+      <!-- Difficulty: the thing nobody in the market publishes -->
+      <section class="block" id="difficulty" aria-labelledby="difficulty-h">
+        <p class="eyebrow">Can I actually do this?</p>
+        <h2 id="difficulty-h" class="block__title">Moderate. If you can walk a hilly hour, you can do this.</h2>
+
+        <div class="scale" role="img" aria-label="Difficulty 3 out of 5: moderate">
+          <div class="scale__track">
+            <span class="scale__step"></span>
+            <span class="scale__step"></span>
+            <span class="scale__step is-active"></span>
+            <span class="scale__step"></span>
+            <span class="scale__step"></span>
+          </div>
+          <div class="scale__labels" aria-hidden="true">
+            <span>Gentle</span><span>Easy</span><span>Moderate</span><span>Demanding</span><span>Hard</span>
+          </div>
+        </div>
+
+        <ul class="checks">
+          <li class="checks__yes">You are comfortable on uneven ground and short climbs</li>
+          <li class="checks__yes">You are fine getting wet and cold for a few minutes</li>
+          <li class="checks__yes">No previous rappelling experience needed — guides teach on site</li>
+          <li class="checks__no">Not suitable with recent shoulder, back or knee injury</li>
+          <li class="checks__no">Not suitable if you are pregnant</li>
+        </ul>
+      </section>
+
+      <!-- Practical facts, surfaced — not hidden behind tabs -->
+      <section class="block" id="practical" aria-labelledby="practical-h">
+        <p class="eyebrow">Practical</p>
+        <h2 id="practical-h" class="block__title">Everything you need before you book.</h2>
+
+        <dl class="facts">
+          <div class="facts__row"><dt>Duration</dt><dd>Approximately 4 hours, door to door.</dd></div>
+          <div class="facts__row"><dt>Departure times</dt><dd>Morning and afternoon. Your exact time is confirmed by us right after booking.</dd></div>
+          <div class="facts__row"><dt>Meeting point</dt><dd>Hotel or Airbnb pick-up within 7&nbsp;km (4.35&nbsp;mi) of downtown La Fortuna. Be ready 5&nbsp;minutes early. Outside that radius, transport is available for an extra fee.</dd></div>
+          <div class="facts__row"><dt>Group size</dt><dd>Minimum 2 participants. Private departures available.</dd></div>
+          <div class="facts__row"><dt>Minimum age</dt><dd>5 years old.</dd></div>
+          <div class="facts__row"><dt>Languages</dt><dd>Certified bilingual guides — English and Spanish.</dd></div>
+        </dl>
+      </section>
+
+      <!-- Included / not included, paired -->
+      <section class="block" id="included" aria-labelledby="included-h">
+        <p class="eyebrow">What you get</p>
+        <h2 id="included-h" class="block__title">Included, and what isn’t.</h2>
+        <div class="pair">
+          <div class="pair__col">
+            <h3 class="pair__head pair__head--in">Included</h3>
+            <ul class="pair__list">
+              <li>Certified bilingual guides</li>
+              <li>All safety equipment</li>
+              <li>Use of lockers</li>
+              <li>Round-trip transport within 7&nbsp;km of downtown La Fortuna</li>
+            </ul>
+          </div>
+          <div class="pair__col">
+            <h3 class="pair__head pair__head--out">Not included</h3>
+            <ul class="pair__list">
+              <li>Meals and drinks</li>
+              <li>Transport beyond the 7&nbsp;km radius</li>
+              <li>Gratuities</li>
+              <li>Personal insurance</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="bring" aria-labelledby="bring-h">
+        <p class="eyebrow">Come prepared</p>
+        <h2 id="bring-h" class="block__title">What to bring.</h2>
+        <ul class="chips">
+          <li>Swimsuit</li>
+          <li>Fast-drying clothing</li>
+          <li>Sandals with ankle straps or water shoes</li>
+          <li>Waterproof sunscreen</li>
+          <li>Towel and dry clothes</li>
+        </ul>
+        <p class="note">Sandals without ankle straps (flip-flops) cannot be used on the canyon route.</p>
+      </section>
+
+      <figure class="figure">
+        <img src="../assets/tree-frog-night.jpg" width="1600" height="1600" alt="Masked tree frog photographed on a night walk near La Fortuna" loading="lazy" decoding="async">
+        <figcaption>The same guides run the night walk. Placeholder image — the canyoning gallery needs its own photography.</figcaption>
+      </figure>
+
+      <!-- Reviews: absent from the current site and from most of the market -->
+      <section class="block" id="reviews" aria-labelledby="reviews-h">
+        <p class="eyebrow">From travellers</p>
+        <h2 id="reviews-h" class="block__title">What people say after the descent.</h2>
+        <div class="rating">
+          <span class="rating__score">4.9</span>
+          <span class="rating__stars" role="img" aria-label="4.9 out of 5">★★★★★</span>
+          <span class="rating__count">Based on verified post-tour reviews</span>
+        </div>
+        <div class="quotes">
+          <blockquote class="quote">
+            <p>“Guides made us feel welcome and comfortable, treating us more like family than guests.”</p>
+            <cite>Verified traveller</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>“Extremely knowledgeable about Costa Rica’s wildlife, culture and natural beauty.”</p>
+            <cite>Verified traveller</cite>
+          </blockquote>
+        </div>
+        <p class="note">Prototype placeholder. Real quotes and counts require the client’s review programme — see proposal, module “Programa de reseñas”.</p>
+      </section>
+
+    </div>
+
+    <!-- ── Right column: the booking panel ─────────────────────────── -->
+    <aside class="layout__aside">
+      <form class="booking" id="book" data-booking>
+        <div class="booking__head">
+          <p class="booking__from">From</p>
+          <p class="booking__price"><span data-total>$103</span> <span class="booking__cur">USD</span></p>
+          <p class="booking__breakdown" data-breakdown>Regular tour · per adult · taxes included</p>
+        </div>
+
+        <div class="field">
+          <label for="tour-type">Tour type</label>
+          <select id="tour-type" name="tour-type" data-type>
+            <option value="103" selected>Regular — shared group</option>
+            <option value="180">Private — your group only</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="tour-date">Date</label>
+          <input type="date" id="tour-date" name="tour-date" required aria-describedby="date-hint">
+          <p class="field__hint" id="date-hint">Availability is confirmed instantly.</p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="adults">Adults</label>
+            <input type="number" id="adults" name="adults" min="1" max="12" value="2" required data-adults>
+          </div>
+          <div class="field">
+            <label for="children">Children <span class="field__opt">(5–11)</span></label>
+            <input type="number" id="children" name="children" min="0" max="12" value="0" data-children>
+          </div>
+        </div>
+
+        <div class="booking__total">
+          <span>Total today</span>
+          <strong data-grand>$206 USD</strong>
+        </div>
+
+        <button class="btn btn--primary" type="submit">Book now — confirm instantly</button>
+
+        <p class="booking__outcome">
+          You pay by card and receive written confirmation immediately. We send your exact pick-up time within 24&nbsp;hours.
+        </p>
+
+        <ul class="booking__trust">
+          <li>Free cancellation up to 48&nbsp;h before the tour</li>
+          <li>Secure payment · Visa, Mastercard, Amex, PayPal</li>
+        </ul>
+
+        <p class="booking__alt">Prefer to ask first? <a href="#book">Message us on WhatsApp</a></p>
+      </form>
+    </aside>
+
+  </div>
+
+  <!-- ── Related tours: the catalogue card language ──────────────── -->
+  <section class="related" id="tours" aria-labelledby="related-h">
+    <div class="shell">
+      <div class="related__head">
+        <div>
+          <p class="eyebrow">Pairs well with</p>
+          <h2 id="related-h" class="block__title">Other ways to spend a day here.</h2>
+        </div>
+        <a class="link-arrow" href="#tours">See all 21 tours <span aria-hidden="true">→</span></a>
+      </div>
+
+      <ul class="cards">
+        <li class="card">
+          <a class="card__link" href="#tours">
+            <span class="card__media"><img src="../assets/volcano.jpg" width="1600" height="1200" alt="Arenal volcano seen from the hiking trail" loading="lazy" decoding="async"></span>
+            <span class="card__body">
+              <span class="card__meta"><span class="pill pill--2">Easy · 2/5</span><span>3.5 h</span></span>
+              <span class="card__title">Arenal Volcano Hike</span>
+              <span class="card__price">From <strong>$75</strong> USD</span>
+            </span>
+          </a>
+        </li>
+        <li class="card">
+          <a class="card__link" href="#tours">
+            <span class="card__media"><img src="../assets/sloth.webp" width="1200" height="1200" alt="Three-toed sloth resting in a tree" loading="lazy" decoding="async"></span>
+            <span class="card__body">
+              <span class="card__meta"><span class="pill pill--1">Gentle · 1/5</span><span>2 h</span></span>
+              <span class="card__title">Sloth Watching Trail</span>
+              <span class="card__price">From <strong>$60</strong> USD</span>
+            </span>
+          </a>
+        </li>
+        <li class="card">
+          <a class="card__link" href="#tours">
+            <span class="card__media"><img src="../assets/safari-float.webp" width="1200" height="1200" alt="Safari float boat on the Peñas Blancas river" loading="lazy" decoding="async"></span>
+            <span class="card__body">
+              <span class="card__meta"><span class="pill pill--1">Gentle · 1/5</span><span>3 h</span></span>
+              <span class="card__title">Safari Float · Peñas Blancas</span>
+              <span class="card__price">From <strong>$84</strong> USD</span>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="shell footer__inner">
+    <div class="footer__brand">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <p>Family-run, La Fortuna. Tours we operate ourselves and partner tours we have run for years — each one labelled.</p>
+    </div>
+    <nav class="footer__nav" aria-label="Footer">
+      <div>
+        <h2>Explore</h2>
+        <a href="#tours">All tours</a>
+        <a href="#tours">Private transfers</a>
+        <a href="#tours">Trip planning</a>
+      </div>
+      <div>
+        <h2>Practical</h2>
+        <a href="#practical">Cancellation policy</a>
+        <a href="#practical">Terms of service</a>
+        <a href="#practical">Privacy policy</a>
+      </div>
+    </nav>
+  </div>
+  <div class="shell footer__legal">
+    <p>Prototype for evaluation. Not a live booking page.</p>
+    <p>Dirección A · “Terreno”</p>
+  </div>
+</footer>
+
+<!-- Sticky mobile booking bar: replaces the two floating overlays that cover body copy today -->
+<div class="mobile-bar" data-mobile-bar>
+  <div class="mobile-bar__price">
+    <span>Total</span>
+    <strong data-grand-mobile>$206 USD</strong>
+  </div>
+  <a class="btn btn--primary btn--compact" href="#book">Check availability</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

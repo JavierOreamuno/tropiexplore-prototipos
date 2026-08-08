@@ -1,0 +1,44 @@
+/* Fuentes empaquetadas localmente, no desde un CDN. Licencia SIL OFL (Google Fonts).
+   Auto-hospedarlas evita la dependencia de terceros y el problema de GDPR que trae
+   cargar Google Fonts remoto — el sitio actual hoy no carga ninguna fuente web, así
+   que este peso es una decisión deliberada y está declarada en cada dirección. */
+
+@font-face {
+  font-family: 'Instrument Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('instrument-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Instrument Sans';
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('instrument-italic.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Anton';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('anton-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url('fraunces-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('bricolage-normal.woff2') format('woff2');
+}
