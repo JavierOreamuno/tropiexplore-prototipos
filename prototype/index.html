@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="description" content="Tres direcciones de diseño para TropiExplore, derivadas de la auditoría del 2026-08-08.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <title>Direcciones de diseño · TropiExplore</title>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
@@ -30,7 +31,7 @@
   .meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.75rem}
   .tag{font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:.4rem .85rem;color:var(--ink-2);background:var(--surface)}
 
-  .grid{display:grid;gap:1.25rem;padding-bottom:clamp(3rem,7vw,5rem)}
+  .grid{display:grid;gap:1.25rem;padding-bottom:clamp(3.5rem,8vw,6rem)}
   /* minmax(0,1fr) — con 1fr a secas el contenido ensancha la columna y los
      thumbnails quedan de distinta altura. Mismo bug que en la dirección B. */
   @media(width>=56rem){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -58,18 +59,6 @@
   .card .go span{transition:transform .25s var(--ease)}
   .card:hover .go span{transform:translateX(4px)}
 
-  .note{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(1.5rem,3vw,2.25rem);margin-bottom:clamp(3rem,7vw,5rem)}
-  .note h3{font-family:var(--display);font-weight:400;font-size:1.5rem;margin-bottom:.75rem}
-  .note p{color:var(--ink-2);max-width:76ch;font-size:.94rem}
-  .note p + p{margin-top:.75rem}
-  .note ul{margin:.75rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.94rem;display:grid;gap:.35rem}
-
-  .table-wrap{overflow-x:auto}
-  table{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:1.25rem;min-width:38rem}
-  th,td{text-align:left;padding:.7rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
-  th{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
-  td:first-child{font-weight:620}
-  .ok{color:var(--lime-ink);font-weight:650}
 
   footer{border-top:1px solid var(--line);padding-block:2rem;font-size:.8rem;color:var(--ink-3)}
 </style>
@@ -158,53 +147,6 @@
 
   </div>
 
-  <section class="note">
-    <h3>Qué comparten las tres</h3>
-    <p>
-      Las diferencias son de jerarquía y de voz, no de rigor. Las tres cumplen los mismos
-      criterios de aceptación que están en la cotización, y las tres resuelven los mismos
-      hallazgos de la auditoría:
-    </p>
-    <ul>
-      <li><strong>Sin pestañas cerradas.</strong> Duración, horarios, punto de encuentro, edad mínima y cancelación se leen sin hacer clic. Hoy tres de cuatro pestañas arrancan cerradas.</li>
-      <li><strong>Total resuelto antes del checkout.</strong> Cambia según tipo de tour, adultos y menores. El privado se cobra por grupo, no por persona.</li>
-      <li><strong>Se dice qué pasa al reservar.</strong> Pago con tarjeta, confirmación escrita inmediata, hora exacta en 24 horas.</li>
-      <li><strong>Una sola acción primaria.</strong> WhatsApp queda como vía secundaria explícita. Hoy hay 7-8 CTAs con 3-4 etiquetas, una vacía.</li>
-      <li><strong>Dificultad como dato comparable.</strong> Escala de 5 pasos. Ningún competidor de La Fortuna la publica de forma consistente.</li>
-      <li><strong>Una sola barra flotante en móvil</strong>, que se oculta cuando el panel de reserva real está en pantalla. Hoy el chat y el badge de reCAPTCHA tapan el texto al mismo tiempo.</li>
-    </ul>
-    <p>
-      El sistema de reserva no se toca: JetBooking + WooCommerce + Tilopay sigue siendo el motor.
-      Estos prototipos rediseñan la página que lo rodea.
-    </p>
-  </section>
-
-  <section class="note">
-    <h3>Verificación contra los presupuestos</h3>
-    <p>Medido en las tres direcciones a 1440, 768 y 390 px, con las mismas herramientas de la auditoría:</p>
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr><th>Criterio</th><th>Sitio actual</th><th>A</th><th>B</th><th>C</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Desborde horizontal</td><td>141 px en 9/9 páginas</td><td class="ok">0</td><td class="ok">0</td><td class="ok">0</td></tr>
-          <tr><td>Objetivos táctiles &lt; 24 px</td><td>9–14 por página</td><td class="ok">0</td><td class="ok">0</td><td class="ok">0</td></tr>
-          <tr><td>Imágenes sin texto alternativo</td><td>0 en tours</td><td class="ok">0</td><td class="ok">0</td><td class="ok">0</td></tr>
-          <tr><td>Imágenes sin dimensiones</td><td>hasta 7 por página</td><td class="ok">0</td><td class="ok">0</td><td class="ok">0</td></tr>
-          <tr><td>Nodos DOM · portada</td><td>687</td><td class="ok">192</td><td class="ok">234</td><td class="ok">135</td></tr>
-          <tr><td>Nodos DOM · ficha de tour</td><td>673–997</td><td class="ok">244</td><td class="ok">282</td><td class="ok">223</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p>
-      <strong>Una decisión declarada:</strong> el sitio actual no carga ninguna fuente web, y eso lo
-      registramos como una fortaleza. Estos prototipos sí cargan tipografías, pero
-      <em>auto-hospedadas</em> y en formato woff2, no desde un CDN de terceros. Es un intercambio
-      deliberado: peso a cambio de voz tipográfica propia. Si prefieren conservar cero fuentes web,
-      las tres direcciones funcionan con la pila del sistema y lo indicamos en el traspaso.
-    </p>
-  </section>
 
 </main>
 
